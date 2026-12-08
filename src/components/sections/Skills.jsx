@@ -2,11 +2,15 @@ import React, { useEffect, useRef } from "react";
 import {
   SiCplusplus,
   SiPython,
+  SiHtml5,
+  SiCss3,
+  SiJavascript,
   SiGit,
   SiGithub,
   SiLinux,
 } from "react-icons/si";
 import { VscCode } from "react-icons/vsc";
+import { HiSparkles } from "react-icons/hi2";
 import { useDeviceCapabilities } from "@/utils/deviceCapabilities";
 
 const Skills = () => {
@@ -53,10 +57,10 @@ const Skills = () => {
         </h2>
 
         <p className="text-gray-300 text-sm sm:text-base mb-12 max-w-2xl mx-auto font-light leading-relaxed">
-          Currently exploring and strengthening fundamentals in <span className="text-cyan-400 font-semibold">C++</span> and <span className="text-amber-400 font-semibold">Python</span>, learning through hands-on experimentation.
+          Learning core fundamentals in <span className="text-cyan-400 font-semibold">C++</span> and <span className="text-amber-400 font-semibold">Python</span>, while pairing <span className="text-teal-300 font-semibold">HTML / CSS / JS</span>, WebAssembly, and <span className="text-purple-300 font-semibold">AI-assisted development</span> to design and ship live web products.
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl w-full mx-auto mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl w-full mx-auto mb-6">
           <div className="bg-[#090d1f]/85 border border-cyan-500/30 rounded-2xl p-6 backdrop-blur-xl hover:border-cyan-400/60 transition-all hover:scale-[1.02] flex items-center gap-5 text-left shadow-lg group">
             <div className="p-4 bg-cyan-500/10 border border-cyan-400/30 rounded-xl text-cyan-400 text-5xl group-hover:scale-110 transition-transform">
               <SiCplusplus />
@@ -64,10 +68,10 @@ const Skills = () => {
             <div>
               <h3 className="text-white text-xl font-bold flex items-center gap-2">
                 <span>C++</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">Core</span>
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 whitespace-nowrap shrink-0">Core Study</span>
               </h3>
               <p className="text-gray-300 text-sm mt-1 leading-snug">
-                Object-oriented programming, data structures, algorithms, and system fundamentals.
+                Object-oriented programming, memory fundamentals, algorithms, and WebAssembly kernels.
               </p>
             </div>
           </div>
@@ -79,10 +83,44 @@ const Skills = () => {
             <div>
               <h3 className="text-white text-xl font-bold flex items-center gap-2">
                 <span>Python</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">Logic</span>
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 whitespace-nowrap shrink-0">Logic</span>
               </h3>
               <p className="text-gray-300 text-sm mt-1 leading-snug">
                 Scripting, automation, algorithmic problem solving, and experimental projects.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl w-full mx-auto mb-12">
+          <div className="bg-[#090d1f]/80 border border-teal-500/30 rounded-2xl p-5 backdrop-blur-xl hover:border-teal-400/60 transition-all hover:scale-[1.02] flex items-center gap-4 text-left shadow-lg group">
+            <div className="p-3 bg-teal-500/10 border border-teal-400/30 rounded-xl flex items-center gap-1.5 text-2xl shrink-0 group-hover:scale-105 transition-transform">
+              <SiHtml5 className="text-orange-400" />
+              <SiCss3 className="text-sky-400" />
+              <SiJavascript className="text-yellow-300" />
+            </div>
+            <div>
+              <h3 className="text-white text-base sm:text-lg font-bold flex flex-wrap items-center gap-2">
+                <span className="whitespace-nowrap">HTML, CSS &amp; JS</span>
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-teal-500/20 text-teal-300 border border-teal-500/30 whitespace-nowrap shrink-0">Web Layer</span>
+              </h3>
+              <p className="text-gray-300 text-xs sm:text-sm mt-1 leading-snug">
+                Browser UI, responsive layouts, and WASM integrations powering shipped web tools.
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-[#090d1f]/80 border border-purple-500/30 rounded-2xl p-5 backdrop-blur-xl hover:border-purple-400/60 transition-all hover:scale-[1.02] flex items-center gap-4 text-left shadow-lg group">
+            <div className="p-3.5 bg-purple-500/10 border border-purple-400/30 rounded-xl text-purple-300 text-4xl shrink-0 group-hover:scale-110 transition-transform">
+              <HiSparkles />
+            </div>
+            <div>
+              <h3 className="text-white text-base sm:text-lg font-bold flex flex-wrap items-center gap-2">
+                <span className="whitespace-nowrap">AI-Assisted Dev</span>
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30 whitespace-nowrap shrink-0">Workflow</span>
+              </h3>
+              <p className="text-gray-300 text-xs sm:text-sm mt-1 leading-snug">
+                Transparent AI co-building for fast UI iteration, debugging, and shipping real apps.
               </p>
             </div>
           </div>
@@ -109,6 +147,16 @@ const Skills = () => {
               <VscCode className="text-cyan-400 text-xl" />
               <span className="text-sm font-medium font-mono">VS Code</span>
             </div>
+          </div>
+
+          <div className="mt-8 flex justify-center">
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new CustomEvent("open-algorithm-visualizer"))}
+              className="px-6 py-2.5 rounded-full bg-gradient-to-r from-cyan-950/80 via-slate-900/90 to-sky-950/80 border border-cyan-400/40 hover:border-cyan-300 text-cyan-200 hover:text-white text-xs sm:text-sm font-mono font-medium shadow-[0_0_24px_rgba(6,182,212,0.2)] hover:shadow-[0_0_32px_rgba(6,182,212,0.4)] transition-all hover:scale-[1.02] cursor-pointer"
+            >
+              Launch Live C++20 WASM Lab →
+            </button>
           </div>
         </div>
       </div>

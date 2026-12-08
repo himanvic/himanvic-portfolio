@@ -1,6 +1,7 @@
 // File Name: githubSync.js
 const GITHUB_USERNAME = "himanvic";
 const CACHE_KEY = "himanvic_github_repos_v3";
+const RATE_LIMIT_KEY = "himanvic_github_ratelimit_until";
 const CACHE_EXPIRY_MS = 30 * 60 * 1000;
 const FETCH_TIMEOUT_MS = 6000;
 
@@ -9,6 +10,8 @@ const REPO_IMAGES = Object.freeze({
   "naradnow": "/assets/images/projects/naradnow.webp",
   "rail-route": "/assets/images/projects/rail-route.webp",
   "rail-route-website": "/assets/images/projects/rail-route.webp",
+  "pannavicweb": "/assets/images/projects/pannavic-web.webp",
+  "pannavic-web": "/assets/images/projects/pannavic-web.webp",
   "bottelneck.sys": "/assets/images/projects/bottelneck.webp",
   "bottelneck": "/assets/images/projects/bottelneck.webp",
   "sanskode": "/assets/images/projects/sanskode.webp",
@@ -85,6 +88,11 @@ export async function fetchGitHubRepos() {
       }
     }
 
+    const rateLimitUntil = Number(localStorage.getItem(RATE_LIMIT_KEY) || "0");
+    if (Number.isFinite(rateLimitUntil) && Date.now() < rateLimitUntil) {
+      return null;
+    }
+
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
 
@@ -101,6 +109,15 @@ export async function fetchGitHubRepos() {
       );
     } finally {
       clearTimeout(timer);
+    }
+
+    if (response.status === 403 || response.status === 429) {
+      try {
+        localStorage.setItem(RATE_LIMIT_KEY, String(Date.now() + CACHE_EXPIRY_MS));
+      } catch {
+        // Ignore storage errors
+      }
+      return null;
     }
 
     if (!response.ok) return null;

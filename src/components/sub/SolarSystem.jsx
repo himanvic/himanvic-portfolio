@@ -11,11 +11,13 @@ const RealTimeEarthCore = lazy(() => import("./RealTimeEarthCore"));
 import {
   SiCplusplus,
   SiPython,
+  SiJavascript,
   SiGit,
   SiLinux,
   SiGithub,
 } from "react-icons/si";
 import { VscCode } from "react-icons/vsc";
+import { HiSparkles } from "react-icons/hi2";
 
 const PLANETS = [
   {
@@ -35,6 +37,24 @@ const PLANETS = [
     glow: "rgba(250, 204, 21, 0.6)",
     border: "border-yellow-400/60",
     badge: "bg-yellow-500/20 text-yellow-300",
+  },
+  {
+    name: "HTML/CSS/JS",
+    role: "Web UI & WASM Bridges",
+    icon: SiJavascript,
+    color: "#2dd4bf",
+    glow: "rgba(45, 212, 191, 0.6)",
+    border: "border-teal-400/60",
+    badge: "bg-teal-500/20 text-teal-300",
+  },
+  {
+    name: "AI Workflow",
+    role: "AI-Assisted Prototyping & Dev",
+    icon: HiSparkles,
+    color: "#c084fc",
+    glow: "rgba(192, 132, 252, 0.6)",
+    border: "border-purple-400/60",
+    badge: "bg-purple-500/20 text-purple-300",
   },
   {
     name: "Linux",

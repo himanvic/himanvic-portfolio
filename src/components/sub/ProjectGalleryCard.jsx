@@ -1,10 +1,10 @@
 // File Name: ProjectGalleryCard.jsx
 import React, { useState, useRef } from "react";
 import { SiCplusplus, SiPython } from "react-icons/si";
-import { FaGithub, FaStar, FaExternalLinkAlt } from "react-icons/fa";
+import { FaGithub, FaStar, FaExternalLinkAlt, FaInfoCircle } from "react-icons/fa";
 import { useDeviceCapabilities } from "@/utils/deviceCapabilities";
 
-const ProjectGalleryCard = ({ name, description, link, tech, image, stars }) => {
+const ProjectGalleryCard = ({ name, description, link, repo, tech, image, stars, onInspect }) => {
   const [imgError, setImgError] = useState(!image);
   const cardRef = useRef(null);
   const glareRef = useRef(null);
@@ -123,12 +123,12 @@ const ProjectGalleryCard = ({ name, description, link, tech, image, stars }) => 
       </div>
 
       {link && (
-        <div className="px-5 pb-5">
+        <div className="px-5 pb-5 flex items-center gap-2">
           <a
             href={link}
             target="_blank"
             rel="noopener noreferrer"
-            className={`w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-medium transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md ${
+            className={`flex-1 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-medium transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md ${
               isGithub
                 ? "bg-slate-800/80 hover:bg-slate-700/90 text-gray-200 border border-cyan-500/30 hover:border-cyan-400"
                 : "bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:scale-[1.02]"
@@ -146,6 +146,29 @@ const ProjectGalleryCard = ({ name, description, link, tech, image, stars }) => 
               </>
             )}
           </a>
+          {repo && !isGithub && (
+            <a
+              href={repo}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${name} GitHub repository`}
+              title="View Source on GitHub"
+              className="p-2.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/90 text-gray-200 border border-cyan-500/30 hover:border-cyan-400 transition-all cursor-pointer"
+            >
+              <FaGithub className="text-base" />
+            </a>
+          )}
+          {onInspect && (
+            <button
+              type="button"
+              onClick={onInspect}
+              aria-label={`${name} build breakdown`}
+              title="Architecture & AI Workflow Breakdown"
+              className="p-2.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/90 text-cyan-300 border border-cyan-500/30 hover:border-cyan-400 transition-all cursor-pointer"
+            >
+              <FaInfoCircle className="text-base" />
+            </button>
+          )}
         </div>
       )}
     </div>

@@ -2,11 +2,11 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const titles = [
-  "C++ Systems Programmer",
-  "Python Algorithm Builder",
+  "C++ & Python Learner",
+  "AI-Assisted Web Builder",
+  "WASM & Systems Explorer",
   "Curious by Nature",
   "Creative Problem Solver",
-  "Student Developer & Explorer",
 ];
 
 const RotatingTitles = () => {
