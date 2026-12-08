@@ -16,8 +16,8 @@ const WORDS = [
   },
   {
     name: "C++",
-    subtitle: "Core Language",
-    description: "Systems programming, algorithms, low-level mechanics, and performance fundamentals.",
+    subtitle: "Core Language & WASM",
+    description: "Systems programming, algorithms, low-level mechanics, and freestanding C++20 WebAssembly kernels.",
     colors: ["#38bdf8", "#0284c7", "#00f0ff", "#7dd3fc", "#ffffff"],
     primary: "#38bdf8",
     glow: "rgba(56, 189, 248, 0.55)",
@@ -32,8 +32,8 @@ const WORDS = [
   },
   {
     name: "Dynamics",
-    subtitle: "Computational Physics & Motion",
-    description: "Where algorithms, system mechanics, and real-time interactive simulation meet.",
+    subtitle: "Computational Physics & WASM",
+    description: "Where C++20 WebAssembly physics, system mechanics, and real-time browser graphics meet.",
     colors: ["#00f0ff", "#38bdf8", "#0ea5e9", "#facc15", "#ffffff"],
     primary: "#00f0ff",
     glow: "rgba(0, 240, 255, 0.5)",
@@ -41,7 +41,7 @@ const WORDS = [
   {
     name: "Curiosity",
     subtitle: "Core Philosophy",
-    description: "Driven by asking 'how does it work under the hood?' and building to find out.",
+    description: "Driven by asking 'how does it work under the hood?' — mastering C++ & Python while pairing HTML/CSS/JS and AI to ship real tools.",
     colors: ["#f59e0b", "#38bdf8", "#10b981", "#fbbf24", "#ffffff"],
     primary: "#f59e0b",
     glow: "rgba(245, 158, 11, 0.5)",
@@ -623,11 +623,20 @@ const Profile = () => {
         <div className="mt-4 pt-4 border-t border-cyan-500/20 w-full flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400 gap-2 px-2">
           <div className="flex items-center gap-1.5">
             <span className="text-cyan-300 font-semibold">Interactive Canvas:</span>
-            <span className="text-cyan-400 font-mono">Real-Time Particle Simulation</span>
+            <span className="text-cyan-400 font-mono">C++20 WebAssembly Particle Engine</span>
             <span className="text-gray-500 hidden sm:inline">(Euler Dynamics)</span>
           </div>
-          <div className="text-gray-500 font-mono text-[11px]">
-            Damped Euler Springs • Zero-Point Vibration • Shockwave Dynamics
+          <div className="flex items-center gap-3">
+            <span className="text-gray-500 font-mono text-[11px] hidden md:inline">
+              Damped Springs • Zero-Point Vibration • Shockwaves
+            </span>
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new CustomEvent("open-algorithm-visualizer"))}
+              className="px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 hover:border-cyan-300 text-cyan-200 hover:text-white font-mono text-[11px] transition-all cursor-pointer"
+            >
+              Open C++ WASM Lab →
+            </button>
           </div>
         </div>
       </div>

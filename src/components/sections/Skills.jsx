@@ -148,6 +148,16 @@ const Skills = () => {
               <span className="text-sm font-medium font-mono">VS Code</span>
             </div>
           </div>
+
+          <div className="mt-8 flex justify-center">
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new CustomEvent("open-algorithm-visualizer"))}
+              className="px-6 py-2.5 rounded-full bg-gradient-to-r from-cyan-950/80 via-slate-900/90 to-sky-950/80 border border-cyan-400/40 hover:border-cyan-300 text-cyan-200 hover:text-white text-xs sm:text-sm font-mono font-medium shadow-[0_0_24px_rgba(6,182,212,0.2)] hover:shadow-[0_0_32px_rgba(6,182,212,0.4)] transition-all hover:scale-[1.02] cursor-pointer"
+            >
+              Launch Live C++20 WASM Lab →
+            </button>
+          </div>
         </div>
       </div>
 

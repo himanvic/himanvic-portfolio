@@ -101,8 +101,8 @@ export const CommandPalette = ({ onOpenVisualizer }) => {
         id: "act-algo",
         group: "Interactive Tools",
         label: "Algorithm Visualizer",
-        hint: "C++ & Python QuickSort / BubbleSort workbench",
-        badge: "Tool",
+        hint: "C++20 WASM & Python QuickSort / BubbleSort workbench",
+        badge: "WASM",
         icon: FaCode,
         accent: "text-amber-300",
         run: () => {
@@ -141,7 +141,7 @@ export const CommandPalette = ({ onOpenVisualizer }) => {
     const navigation = [
       { id: "nav-hero", label: "Top / Hero Solar System", hint: "Scroll to start", idTarget: "" },
       { id: "nav-about", label: "About Me", hint: "Identity, mission & core philosophy", idTarget: "about" },
-      { id: "nav-skills", label: "Languages & Tools", hint: "C++, Python, Linux, Git, VS Code", idTarget: "skills" },
+      { id: "nav-skills", label: "Languages & Tools", hint: "C++, Python, HTML/CSS/JS, WASM & AI Workflow", idTarget: "skills" },
       { id: "nav-projects", label: "Featured Projects Orbit", hint: "3D interactive project carousel", idTarget: "projects" },
       { id: "nav-profile", label: "Profile & Journey", hint: "Interactive particle canvas", idTarget: "profile" },
     ].map((nav) => ({
@@ -302,7 +302,7 @@ export const CommandPalette = ({ onOpenVisualizer }) => {
       case "whoami":
         newLogs.push({
           type: "output",
-          text: "himanvic — Student Systems Developer | C++ & Python | Linux & VS Code",
+          text: "himanvic — C++ & Python Learner | C++20 WASM + HTML/CSS/JS & AI-Assisted Builder",
         });
         break;
 
@@ -349,8 +349,9 @@ export const CommandPalette = ({ onOpenVisualizer }) => {
           type: "cyan",
           text: `struct Developer {
     std::string name = "Himanvic";
-    std::vector<std::string> stack = {"C++20", "Memory Layouts", "Algorithms"};
-    void mission() { std::cout << "Engineering under the hood." << std::endl; }
+    std::vector<std::string> study = {"C++20", "WASM Kernels", "Algorithms"};
+    std::vector<std::string> web   = {"HTML/CSS/JS", "AI-Assisted UI", "CSP"};
+    void mission() { std::cout << "Learn deeply under the hood. Ship useful apps." << std::endl; }
 };`,
         });
         break;

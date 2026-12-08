@@ -57,7 +57,7 @@ const About = () => {
                     <span className="text-xl">👋</span>
                   </h3>
                   <p className="text-xs sm:text-sm font-mono text-cyan-300/80 mt-0.5">
-                    Student Developer &amp; Systems Enthusiast
+                    Student Developer • C++ / Python &amp; Web Builder
                   </p>
                 </div>
               </div>
@@ -65,19 +65,21 @@ const About = () => {
               {/* Story paragraphs */}
               <div className="space-y-4 text-gray-300 text-sm sm:text-base leading-relaxed font-light">
                 <p>
-                  I'm a student developer who enjoys turning ideas into digital experiences. I build and experiment with software projects, developer tools, and creative experiments, bringing ideas to life one project at a time.
+                  I&apos;m a student developer who enjoys turning ideas into practical, privacy-first software — from low-level systems experiments to offline-ready web tools people can open and use right away.
                 </p>
 
                 <p>
-                  I'm currently focused on{" "}
+                  My active study focus is{" "}
                   <span className="text-white font-semibold bg-white/5 px-2 py-0.5 rounded border border-white/10">
                     C++ and Python
                   </span>
-                  , strengthening my programming fundamentals, problem solving, and software design.
+                  — digging into memory, data structures, and freestanding{" "}
+                  <span className="text-cyan-300 font-medium">C++20 WebAssembly</span> kernels.
                 </p>
 
                 <p>
-                  I believe in learning by building, improving through experimentation, and creating things that people can actually use.
+                  When shipping full browser products, I pair <span className="text-teal-300 font-medium">HTML, CSS, and JavaScript</span> with{" "}
+                  <span className="text-purple-300 font-medium">AI-assisted development</span>—handling product architecture, privacy guardrails, debugging, and verification while building interfaces faster.
                 </p>
               </div>
             </div>
@@ -104,10 +106,10 @@ const About = () => {
                     Core Arsenal
                   </div>
                   <h4 className="text-base sm:text-lg font-bold text-white mt-0.5">
-                    C++ &amp; Python
+                    C++, Python &amp; WASM
                   </h4>
                   <p className="text-xs sm:text-sm text-gray-300 mt-1 leading-snug">
-                    Low-level memory &amp; systems programming paired with versatile computational scripting.
+                    Memory &amp; systems fundamentals in C++20 WebAssembly paired with Python logic.
                   </p>
                 </div>
               </div>
@@ -121,13 +123,13 @@ const About = () => {
                 </div>
                 <div>
                   <div className="text-xs uppercase tracking-wider text-amber-400 font-mono font-semibold">
-                    Philosophy
+                    How I Ship Web Apps
                   </div>
                   <h4 className="text-base sm:text-lg font-bold text-white mt-0.5">
-                    Learn by Building
+                    HTML/CSS/JS + AI Co-Dev
                   </h4>
                   <p className="text-xs sm:text-sm text-gray-300 mt-1 leading-snug">
-                    Real code over passive theory. Exploring architecture through iterative experimentation.
+                    Co-building responsive web UIs with AI while owning architecture, CSP security, and testing.
                   </p>
                 </div>
               </div>
@@ -169,7 +171,7 @@ const About = () => {
 
           <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
             <span className="text-cyan-400">⚡</span>
-            <span className="text-gray-300">Languages: C++ &amp; Python Exclusively</span>
+            <span className="text-gray-300">Study: C++ &amp; Python • Web: HTML/CSS/JS + AI</span>
           </div>
         </div>
       </div>

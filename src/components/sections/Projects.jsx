@@ -9,14 +9,18 @@ import {
   FaChevronLeft,
   FaChevronRight,
   FaExternalLinkAlt,
+  FaGithub,
+  FaInfoCircle,
   FaPlay,
   FaPause,
 } from "react-icons/fa";
+import ProjectBreakdownModal from "../sub/ProjectBreakdownModal";
 
 const Projects = () => {
   const { prefersReducedMotion } = useDeviceCapabilities();
   const [projectList, setProjectList] = useState(PROJECTS);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [breakdownProject, setBreakdownProject] = useState(null);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
   const [isInView, setIsInView] = useState(true);
@@ -331,16 +335,45 @@ const Projects = () => {
                 </div>
 
                 {isCenter ? (
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={(e) => e.stopPropagation()}
-                    className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-600 to-sky-500 text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 hover:opacity-95 shadow-lg shadow-cyan-950/50 transition-all hover:scale-[1.02] cursor-pointer"
-                  >
-                    <span>Launch Web App</span>
-                    <FaExternalLinkAlt className="text-xs" />
-                  </a>
+                  <div className="flex items-center gap-2">
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-600 to-sky-500 text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 hover:opacity-95 shadow-lg shadow-cyan-950/50 transition-all hover:scale-[1.02] cursor-pointer"
+                    >
+                      <span>Launch Web App</span>
+                      <FaExternalLinkAlt className="text-xs" />
+                    </a>
+                    {project.repo && (
+                      <a
+                        href={project.repo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${project.name} GitHub repository`}
+                        title="View Source on GitHub"
+                        onClick={(e) => e.stopPropagation()}
+                        className="p-2.5 rounded-xl bg-white/5 border border-white/15 hover:border-cyan-400/60 text-gray-200 hover:text-white transition-colors cursor-pointer"
+                      >
+                        <FaGithub className="text-base" />
+                      </a>
+                    )}
+                    {project.breakdown && (
+                      <button
+                        type="button"
+                        aria-label={`${project.name} architecture breakdown`}
+                        title="How It's Built"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setBreakdownProject(project);
+                        }}
+                        className="p-2.5 rounded-xl bg-white/5 border border-white/15 hover:border-cyan-400/60 text-cyan-300 hover:text-white transition-colors cursor-pointer"
+                      >
+                        <FaInfoCircle className="text-base" />
+                      </button>
+                    )}
+                  </div>
                 ) : (
                   <div className="w-full py-2 px-3 rounded-xl bg-white/5 border border-white/10 text-gray-400 text-xs text-center font-medium flex items-center justify-center gap-1.5 group-hover:text-cyan-300 group-hover:border-cyan-500/30 transition-colors">
                     <span>Click to Revolve</span>
@@ -422,6 +455,11 @@ const Projects = () => {
       >
         View All Projects &amp; Experiments →
       </Link>
+
+      <ProjectBreakdownModal
+        project={breakdownProject}
+        onClose={() => setBreakdownProject(null)}
+      />
     </section>
   );
 };

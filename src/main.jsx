@@ -56,6 +56,12 @@ const GlobalShell = () => {
   const [showStars, setShowStars] = useState(false);
 
   useEffect(() => {
+    const handleOpenVisualizer = () => setIsVisualizerOpen(true);
+    window.addEventListener("open-algorithm-visualizer", handleOpenVisualizer);
+    return () => window.removeEventListener("open-algorithm-visualizer", handleOpenVisualizer);
+  }, []);
+
+  useEffect(() => {
     let cancelled = false;
     const mountStars = () => {
       if (!cancelled) setShowStars(true);

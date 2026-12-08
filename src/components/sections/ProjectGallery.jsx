@@ -2,6 +2,7 @@
 import React, { useState, useEffect } from "react";
 import { PROJECT_GALLERY } from "@/constants/projectGalleryData";
 import ProjectGalleryCard from "../sub/ProjectGalleryCard";
+import ProjectBreakdownModal from "../sub/ProjectBreakdownModal";
 import { fetchGitHubRepos, formatRepoForCard } from "@/utils/githubSync";
 import { Link } from "react-router-dom";
 import { FaArrowLeft, FaGithub } from "react-icons/fa";
@@ -9,6 +10,7 @@ import { FaArrowLeft, FaGithub } from "react-icons/fa";
 const ProjectGallery = () => {
   const [galleryData, setGalleryData] = useState(PROJECT_GALLERY);
   const [isLiveSynced, setIsLiveSynced] = useState(false);
+  const [breakdownProject, setBreakdownProject] = useState(null);
 
   useEffect(() => {
     let isMounted = true;
@@ -132,14 +134,29 @@ const ProjectGallery = () => {
               <div className="flex-1 h-px bg-gradient-to-r from-cyan-500/30 to-transparent" />
             </div>
 
-            <div className="flex flex-wrap justify-center sm:justify-start gap-8">
+            <div
+              className={
+                category === "Featured Web Applications" && data.length === 4
+                  ? "grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center max-w-3xl mx-auto"
+                  : "flex flex-wrap justify-center gap-8"
+              }
+            >
               {data.map((project) => (
-                <ProjectGalleryCard key={project.id} {...project} />
+                <ProjectGalleryCard
+                  key={project.id}
+                  {...project}
+                  onInspect={project.breakdown ? () => setBreakdownProject(project) : undefined}
+                />
               ))}
             </div>
           </div>
         ))}
       </div>
+
+      <ProjectBreakdownModal
+        project={breakdownProject}
+        onClose={() => setBreakdownProject(null)}
+      />
     </section>
   );
 };

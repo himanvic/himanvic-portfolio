@@ -43,7 +43,7 @@ const Footer = () => {
             </div>
 
             <p className="text-gray-400 text-xs sm:text-sm leading-relaxed max-w-sm font-light">
-              Student developer exploring systems, algorithms, and real-time interactive simulations. Building foundational programming depth with C++ and Python.
+              Studying C++ and Python fundamentals from the ground up — while pairing HTML/CSS/JS, WebAssembly, and AI-assisted workflows to ship privacy-first web apps.
             </p>
 
             <div className="flex items-center gap-2 mt-2">

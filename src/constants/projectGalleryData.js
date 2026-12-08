@@ -14,7 +14,17 @@ export const PROJECT_GALLERY = deepFreeze({
       description: "A sleek, India-focused weather and air quality web app delivering real-time forecasts, CPCB-standardized AQI estimates, and actionable weather guides for any Indian city, town, or PIN code.",
       tech: ["Live Forecasts", "CPCB AQI", "Cloudflare Pages", "Open-Meteo"],
       link: "https://mausam-india.pages.dev",
+      repo: "https://github.com/himanvic/mausam-india",
       image: "/assets/images/projects/mausam-india.webp",
+      breakdown: {
+        architecture: [
+          "CPCB AQI breakpoint calculations and multi-pollutant live estimates",
+          "India city, town, and PIN code lookup deployed on Cloudflare Pages",
+          "Responsive 24-hour weather trend visualization",
+        ],
+        workflow:
+          "Architected product requirements, AQI data logic, and responsive UI iteration using AI-assisted HTML/CSS/JS development.",
+      },
     },
     {
       id: "app-2",
@@ -22,7 +32,17 @@ export const PROJECT_GALLERY = deepFreeze({
       description: "An Indian news and current affairs dashboard featuring real-time headlines, official PIB updates, topic filters, search, bookmarks, and automatic light/dark themes.",
       tech: ["News Dashboard", "PIB Updates", "Cloudflare Workers", "Category Filters"],
       link: "https://naradnow.pages.dev/",
+      repo: "https://github.com/himanvic/naradnow",
       image: "/assets/images/projects/naradnow.webp",
+      breakdown: {
+        architecture: [
+          "Edge Worker feed aggregation surfacing official PIB & news headlines",
+          "Client-side topic filters, search, and bookmark persistence",
+          "Adaptive dark/light reading interface",
+        ],
+        workflow:
+          "Directed information architecture, feed filtering, and verification while building the frontend cleanly with AI-assisted coding.",
+      },
     },
     {
       id: "app-3",
@@ -30,7 +50,17 @@ export const PROJECT_GALLERY = deepFreeze({
       description: "A calm, privacy-first Indian Railways companion offering timestamped live train status, station-to-station journey planning, and full route timetables.",
       tech: ["Live Train Status", "Route Timetables", "Station Search", "Cloudflare Pages"],
       link: "https://rail-route-website.pages.dev",
+      repo: "https://github.com/himanvic/rail-route-website",
       image: "/assets/images/projects/rail-route.webp",
+      breakdown: {
+        architecture: [
+          "Server-side Cloudflare API proxy with zero client credential leakage",
+          "Timestamped live train running status and station route lookup",
+          "Zero PNR tracking and clean timetable presentation",
+        ],
+        workflow:
+          "Owned privacy requirements, proxy architecture, and timetable UX while shipping the web layer through AI-assisted workflows.",
+      },
     },
     {
       id: "app-4",
@@ -38,7 +68,17 @@ export const PROJECT_GALLERY = deepFreeze({
       description: "An offline-first PDF, Office, and image studio powered by freestanding C++20 WebAssembly, QPDF AES-256 encryption, pixel redaction, and strict connect-src 'none' privacy.",
       tech: ["C++20 WASM", "QPDF AES-256", "PDF.js & OCR", "Zero Uploads"],
       link: "https://pannavicweb.pages.dev/",
+      repo: "https://github.com/himanvic/Pannavicweb",
       image: "/assets/images/projects/pannavic-web.webp",
+      breakdown: {
+        architecture: [
+          "Freestanding C++20 WASM kernel (pannavic_core.cpp) for image ops, diffing, CRC32 & MD5/RC4",
+          "Strict connect-src 'none' CSP, COOP/COEP headers, and full Service Worker offline precache",
+          "Gated by Playwright E2E tests, Axe accessibility, and zero-external-fetch audits",
+        ],
+        workflow:
+          "Designed C++20 WASM kernel, security architecture, and test gates alongside AI-assisted studio UI engineering.",
+      },
     },
   ],
   "Open Source & Systems Experiments": [
@@ -49,6 +89,14 @@ export const PROJECT_GALLERY = deepFreeze({
       tech: ["C++", "System Architecture", "Performance", "Low-Level"],
       link: "https://github.com/himanvic/bottelneck.sys",
       image: "/assets/images/projects/bottelneck.webp",
+      breakdown: {
+        architecture: [
+          "Direct C++ memory layout, cache locality, and hardware benchmark studies",
+          "Hands-on systems experiments written to strengthen core C++ mastery",
+        ],
+        workflow:
+          "Pure hands-on C++ systems practice focusing on how software interacts with hardware fundamentals.",
+      },
     },
     {
       id: "exp-2",
@@ -57,6 +105,14 @@ export const PROJECT_GALLERY = deepFreeze({
       tech: ["Python", "Algorithms", "Automation", "Logic"],
       link: "https://github.com/himanvic/sanskode",
       image: "/assets/images/projects/sanskode.webp",
+      breakdown: {
+        architecture: [
+          "Python algorithms, modular automation scripts, and computational experiments",
+          "Focus on problem decomposition, data structures, and clean readable code",
+        ],
+        workflow:
+          "Core Python practice sharpening logic, scripting patterns, and algorithmic thinking.",
+      },
     },
   ],
 });
