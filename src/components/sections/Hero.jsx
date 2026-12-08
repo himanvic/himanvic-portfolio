@@ -127,7 +127,7 @@ const Hero = () => {
           </h1>
 
           <p className="mt-6 text-base sm:text-lg text-gray-300 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light">
-            Focused on low-level systems in C++ and algorithmic experimentation in Python. Building digital experiences and mastering software engineering from the ground up.
+            Studying systems in C++ and algorithms in Python from the ground up — while pairing HTML, CSS, JavaScript, WebAssembly, and AI-assisted workflows to ship complete, privacy-first web apps.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-4">

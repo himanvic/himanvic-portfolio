@@ -9,6 +9,8 @@ const REPO_IMAGES = Object.freeze({
   "naradnow": "/assets/images/projects/naradnow.webp",
   "rail-route": "/assets/images/projects/rail-route.webp",
   "rail-route-website": "/assets/images/projects/rail-route.webp",
+  "pannavicweb": "/assets/images/projects/pannavic-web.webp",
+  "pannavic-web": "/assets/images/projects/pannavic-web.webp",
   "bottelneck.sys": "/assets/images/projects/bottelneck.webp",
   "bottelneck": "/assets/images/projects/bottelneck.webp",
   "sanskode": "/assets/images/projects/sanskode.webp",

@@ -93,6 +93,17 @@ const Footer = () => {
                   <span className="text-[10px] text-gray-500">Railways</span>
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://pannavicweb.pages.dev/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-sky-300 transition-colors flex items-center gap-1.5"
+                >
+                  <span>Pannavic Web</span>
+                  <span className="text-[10px] text-gray-500">Docs</span>
+                </a>
+              </li>
               <li className="pt-1">
                 <Link
                   to="/projects"

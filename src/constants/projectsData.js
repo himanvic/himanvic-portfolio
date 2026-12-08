@@ -40,4 +40,15 @@ export const PROJECTS = deepFreeze([
       "A calm, privacy-first Indian Railways companion offering timestamped live train status, station-to-station journey planning, and full route timetables with server-side API security and zero PNR tracking.",
     link: "https://rail-route-website.pages.dev",
   },
+  {
+    id: 4,
+    name: "Pannavic Web",
+    image: "/assets/images/projects/pannavic-web.webp",
+    tag: "Offline Document Studio",
+    tech: ["C++20 WASM", "QPDF AES-256", "Zero Server Uploads"],
+    accent: "#2e8bff",
+    description:
+      "An offline-first PDF, Office, and image studio running in browser memory with freestanding C++20 WebAssembly, QPDF AES-256 encryption, true pixel redaction, and strict connect-src 'none' privacy.",
+    link: "https://pannavicweb.pages.dev/",
+  },
 ]);

@@ -32,6 +32,14 @@ export const PROJECT_GALLERY = deepFreeze({
       link: "https://rail-route-website.pages.dev",
       image: "/assets/images/projects/rail-route.webp",
     },
+    {
+      id: "app-4",
+      name: "Pannavic Web",
+      description: "An offline-first PDF, Office, and image studio powered by freestanding C++20 WebAssembly, QPDF AES-256 encryption, pixel redaction, and strict connect-src 'none' privacy.",
+      tech: ["C++20 WASM", "QPDF AES-256", "PDF.js & OCR", "Zero Uploads"],
+      link: "https://pannavicweb.pages.dev/",
+      image: "/assets/images/projects/pannavic-web.webp",
+    },
   ],
   "Open Source & Systems Experiments": [
     {

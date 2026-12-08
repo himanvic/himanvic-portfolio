@@ -9,7 +9,7 @@ const WORDS = [
   {
     name: "Himanvic",
     subtitle: "Identity & Creator",
-    description: "Student developer passionate about learning, building, and exploring systems.",
+    description: "Student developer learning C++ & Python fundamentals while shipping live web apps with HTML/CSS/JS and AI.",
     colors: ["#38bdf8", "#00f0ff", "#06b6d4", "#facc15", "#ffffff"],
     primary: "#38bdf8",
     glow: "rgba(56, 189, 248, 0.5)",
