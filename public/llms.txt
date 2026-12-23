@@ -1,0 +1,33 @@
+# Himanvic — Developer Portfolio
+
+> **Live Site:** https://himanvic.pages.dev
+> **GitHub:** https://github.com/himanvic
+> **X:** https://x.com/Himanvic_dev
+> **Hugging Face:** https://huggingface.co/himanvic
+> **Email:** himanvic.dev+1@gmail.com
+
+Student developer learning C++ and Python fundamentals from first principles while pairing HTML, CSS, JavaScript, WebAssembly, and AI-assisted development to ship privacy-first web tools.
+
+## Key Pages
+
+- [Home Portfolio](https://himanvic.pages.dev/): Hero solar system (8 orbiting tech nodes), About, Languages & Tools, 3D rotating project carousel, and interactive C++20 WASM Quantum Particle Morph canvas.
+- [Project Archive](https://himanvic.pages.dev/projects): Full showcase of live web applications, extensions, and C++/Python experiments.
+
+## Featured Projects
+
+- [Vayunel](https://vayunel.pages.dev/) ([GitHub](https://github.com/himanvic/vayunel)): India-focused weather and CPCB-standardized AQI web app with PIN-code and city search.
+- [Pannavic](https://pannavicweb.pages.dev/) ([GitHub](https://github.com/himanvic/Pannavicweb)): Offline-first PDF, Office, and image studio powered by freestanding C++20 WebAssembly, QPDF AES-256 encryption, pixel redaction, and strict `connect-src 'none'` privacy.
+- [cmantic-modern](https://github.com/himanvic/cmantic-modern): Modernized C/C++ VS Code extension for code generation, refactoring helpers, and systems programming workflows.
+- [NaradNow](https://naradnow.pages.dev/) ([GitHub](https://github.com/himanvic/naradnow)): Indian news and current affairs dashboard with official PIB updates and topic filters.
+- [Rail & Route](https://rail-route-website.pages.dev) ([GitHub](https://github.com/himanvic/rail-route-website)): Privacy-first Indian Railways companion with live running status and zero PNR tracking.
+
+## Open Source Experiments
+
+- [bottelneck.sys](https://github.com/himanvic/bottelneck.sys): C++ systems, memory layout, and performance experiments.
+- [sanskode](https://github.com/himanvic/sanskode): Python algorithms, scripting, and automation experiments.
+
+## Technical Architecture
+
+- Frontend: React 19, Vite, Tailwind CSS, Framer Motion, Three.js / WebGL.
+- Compute Core: Freestanding C++20 compiled to WebAssembly (`src/cpp/himanvic_core.cpp` -> `public/assets/wasm/himanvic_core.wasm`).
+- Security: Strict Cloudflare Pages CSP (`default-src 'none'`, `'self' 'wasm-unsafe-eval'`), HSTS preload, COOP/CORP isolation, SHA-384 SRI hashes, and private advisory disclosure via GitHub (`SECURITY.md` and `/.well-known/security.txt`).

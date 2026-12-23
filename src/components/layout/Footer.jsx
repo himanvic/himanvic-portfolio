@@ -1,6 +1,7 @@
 // File Name: Footer.jsx
 import React from "react";
-import { FaGithub, FaTwitter, FaArrowUp, FaExternalLinkAlt } from "react-icons/fa";
+import { FaGithub, FaArrowUp, FaExternalLinkAlt, FaEnvelope } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { SiHuggingface } from "react-icons/si";
 import { Link } from "react-router-dom";
 
@@ -62,12 +63,12 @@ const Footer = () => {
             <ul className="flex flex-col gap-2.5 text-xs sm:text-sm text-gray-400">
               <li>
                 <a
-                  href="https://mausam-india.pages.dev"
+                  href="https://vayunel.pages.dev/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-cyan-300 transition-colors flex items-center gap-1.5"
                 >
-                  <span>Mausam India</span>
+                  <span>Vayunel</span>
                   <span className="text-[10px] text-gray-500">AQI</span>
                 </a>
               </li>
@@ -100,7 +101,7 @@ const Footer = () => {
                   rel="noopener noreferrer"
                   className="hover:text-sky-300 transition-colors flex items-center gap-1.5"
                 >
-                  <span>Pannavic Web</span>
+                  <span>Pannavic</span>
                   <span className="text-[10px] text-gray-500">Docs</span>
                 </a>
               </li>
@@ -168,8 +169,17 @@ const Footer = () => {
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors flex items-center gap-2"
                 >
-                  <FaTwitter className="text-sm" />
-                  <span>Twitter / X</span>
+                  <FaXTwitter className="text-sm" />
+                  <span>X</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:himanvic.dev+1@gmail.com"
+                  className="hover:text-cyan-300 transition-colors flex items-center gap-2"
+                >
+                  <FaEnvelope className="text-sm" />
+                  <span>Email</span>
                 </a>
               </li>
               <li>

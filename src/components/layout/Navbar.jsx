@@ -3,7 +3,6 @@ import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
   FaGithub,
-  FaTwitter,
   FaExternalLinkAlt,
   FaBars,
   FaTimes,
@@ -11,6 +10,7 @@ import {
   FaVolumeUp,
   FaSearch,
 } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { SiHuggingface } from "react-icons/si";
 import { motion, AnimatePresence } from "framer-motion";
 import { toggleAudioMute, getIsAudioMuted } from "@/utils/audio";
@@ -162,10 +162,10 @@ const Navbar = () => {
             href="https://x.com/Himanvic_dev"
             target="_blank"
             rel="noopener noreferrer"
-            title="Twitter / X"
+            title="X"
             className="w-8 h-8 rounded-full bg-white/5 border border-white/10 hover:border-cyan-400 hover:bg-cyan-900/30 text-gray-300 hover:text-white flex items-center justify-center transition-all hover:scale-105"
           >
-            <FaTwitter className="text-sm" />
+            <FaXTwitter className="text-sm" />
           </a>
           <a
             href="https://huggingface.co/himanvic"
@@ -258,7 +258,7 @@ const Navbar = () => {
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 text-xs text-gray-300 hover:text-white"
               >
-                <FaTwitter /> Twitter / X
+                <FaXTwitter /> X
               </a>
               <a
                 href="https://huggingface.co/himanvic"

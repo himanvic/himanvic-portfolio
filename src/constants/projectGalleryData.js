@@ -10,12 +10,12 @@ export const PROJECT_GALLERY = deepFreeze({
   "Featured Web Applications": [
     {
       id: "app-1",
-      name: "Mausam India",
+      name: "Vayunel",
       description: "A sleek, India-focused weather and air quality web app delivering real-time forecasts, CPCB-standardized AQI estimates, and actionable weather guides for any Indian city, town, or PIN code.",
       tech: ["Live Forecasts", "CPCB AQI", "Cloudflare Pages", "Open-Meteo"],
-      link: "https://mausam-india.pages.dev",
-      repo: "https://github.com/himanvic/mausam-india",
-      image: "/assets/images/projects/mausam-india.webp",
+      link: "https://vayunel.pages.dev/",
+      repo: "https://github.com/himanvic/vayunel",
+      image: "/assets/images/projects/vayunel.webp",
       breakdown: {
         architecture: [
           "CPCB AQI breakpoint calculations and multi-pollutant live estimates",
@@ -64,7 +64,7 @@ export const PROJECT_GALLERY = deepFreeze({
     },
     {
       id: "app-4",
-      name: "Pannavic Web",
+      name: "Pannavic",
       description: "An offline-first PDF, Office, and image studio powered by freestanding C++20 WebAssembly, QPDF AES-256 encryption, pixel redaction, and strict connect-src 'none' privacy.",
       tech: ["C++20 WASM", "QPDF AES-256", "PDF.js & OCR", "Zero Uploads"],
       link: "https://pannavicweb.pages.dev/",
@@ -112,6 +112,22 @@ export const PROJECT_GALLERY = deepFreeze({
         ],
         workflow:
           "Core Python practice sharpening logic, scripting patterns, and algorithmic thinking.",
+      },
+    },
+    {
+      id: "exp-3",
+      name: "cmantic-modern",
+      description: "A modernized C/C++ VS Code extension focused on code generation, refactoring helpers, and smoother systems programming workflows.",
+      tech: ["C/C++ Tooling", "VS Code Extension", "Code Generation"],
+      link: "https://github.com/himanvic/cmantic-modern",
+      image: "/assets/images/projects/cmantic-modern.webp",
+      breakdown: {
+        architecture: [
+          "Editor tooling tailored for modern C/C++ source navigation and generation",
+          "Streamlined refactoring commands inside Visual Studio Code",
+        ],
+        workflow:
+          "Built and maintained as a dedicated C/C++ developer productivity extension on GitHub.",
       },
     },
   ],

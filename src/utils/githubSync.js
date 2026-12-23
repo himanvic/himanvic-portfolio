@@ -6,12 +6,14 @@ const CACHE_EXPIRY_MS = 30 * 60 * 1000;
 const FETCH_TIMEOUT_MS = 6000;
 
 const REPO_IMAGES = Object.freeze({
-  "mausam-india": "/assets/images/projects/mausam-india.webp",
+  "vayunel": "/assets/images/projects/vayunel.webp",
+  "mausam-india": "/assets/images/projects/vayunel.webp",
   "naradnow": "/assets/images/projects/naradnow.webp",
   "rail-route": "/assets/images/projects/rail-route.webp",
   "rail-route-website": "/assets/images/projects/rail-route.webp",
   "pannavicweb": "/assets/images/projects/pannavic-web.webp",
   "pannavic-web": "/assets/images/projects/pannavic-web.webp",
+  "cmantic-modern": "/assets/images/projects/cmantic-modern.webp",
   "bottelneck.sys": "/assets/images/projects/bottelneck.webp",
   "bottelneck": "/assets/images/projects/bottelneck.webp",
   "sanskode": "/assets/images/projects/sanskode.webp",

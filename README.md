@@ -30,8 +30,8 @@ I am a student developer focused on building strong fundamentals from the ground
 
 | Application | Description | Live Demo | Repository |
 | :--- | :--- | :--- | :--- |
-| **Pannavic Web** | Offline-first PDF, Office & image studio powered by freestanding C++20 WASM, QPDF AES-256 encryption, pixel redaction, and `connect-src 'none'` privacy. | [pannavicweb.pages.dev](https://pannavicweb.pages.dev/) | [`Pannavicweb`](https://github.com/himanvic/Pannavicweb) |
-| **Mausam India** | India-focused weather and air quality web app delivering real-time forecasts, CPCB-standardized AQI estimates, and PIN-code search. | [mausam-india.pages.dev](https://mausam-india.pages.dev) | [`mausam-india`](https://github.com/himanvic/mausam-india) |
+| **Pannavic** | Offline-first PDF, Office & image studio powered by freestanding C++20 WASM, QPDF AES-256 encryption, pixel redaction, and `connect-src 'none'` privacy. | [pannavicweb.pages.dev](https://pannavicweb.pages.dev/) | [`Pannavicweb`](https://github.com/himanvic/Pannavicweb) |
+| **Vayunel** | India-focused weather and air quality web app delivering real-time forecasts, CPCB-standardized AQI estimates, and PIN-code search. | [vayunel.pages.dev](https://vayunel.pages.dev/) | [`vayunel`](https://github.com/himanvic/vayunel) |
 | **NaradNow** | Indian news and current affairs dashboard with official PIB updates, topic filters, bookmarks, and light/dark themes. | [naradnow.pages.dev](https://naradnow.pages.dev/) | [`naradnow`](https://github.com/himanvic/naradnow) |
 | **Rail & Route** | Privacy-first Indian Railways companion offering live running status, route timetables, and server-side API proxy with zero PNR tracking. | [rail-route-website.pages.dev](https://rail-route-website.pages.dev) | [`rail-route-website`](https://github.com/himanvic/rail-route-website) |
 
@@ -39,6 +39,7 @@ I am a student developer focused on building strong fundamentals from the ground
 
 ## 🔬 Systems & Algorithmic Experiments
 
+* **[`cmantic-modern`](https://github.com/himanvic/cmantic-modern)** — Modernized C/C++ VS Code extension for code generation, refactoring helpers, and developer productivity.
 * **[`bottelneck.sys`](https://github.com/himanvic/bottelneck.sys)** — C++ systems and performance experimentation exploring memory layout, cache behavior, and low-level fundamentals.
 * **[`sanskode`](https://github.com/himanvic/sanskode)** — Python explorations, algorithmic problem solving, and automation scripts.
 
@@ -81,7 +82,10 @@ himanvic-portfolio/
 │   ├── _headers                       # Cloudflare Pages CSP, HSTS, caching & isolation
 │   ├── _redirects                     # Cloudflare Pages SPA fallback routing
 │   ├── favicon.svg                    # Custom H-monogram logo
+│   ├── google9d38a9f619b0aa10.html    # Google Search Console ownership verification
+│   ├── llms.txt                       # AI assistant & crawler summary
 │   ├── robots.txt                     # Crawler & scraper rules
+│   ├── sitemap.xml                    # XML sitemap for search indexing
 │   └── assets/
 │       ├── images/projects/           # Featured & experiment card banners (.webp / .png)
 │       ├── textures/earth/            # 3D Earth surface & cloud textures
@@ -108,29 +112,18 @@ himanvic-portfolio/
 
 ---
 
-## 🛠️ Local Development
+## 🛠️ Built With
 
-```bash
-# Clone the repository
-git clone https://github.com/himanvic/himanvic-portfolio.git
-cd himanvic-portfolio
-
-# Install dependencies
-npm install
-
-# Start local dev server
-npm run dev
-
-# Lint and build production bundle
-npm run lint
-npm run build
-
-# (Optional) Recompile C++20 WebAssembly binary (requires LLVM Clang + LLD for wasm32)
-npm run build:wasm
-```
+`React 19` • `Vite` • `Tailwind CSS` • `Framer Motion` • `Three.js` • `C++20 WebAssembly` • `Cloudflare Pages`
 
 ---
 
 ## 📄 License & Reuse
 
 Source code in this repository is licensed under the **[MIT License](./LICENSE)** (`Copyright (c) 2026 Himanvic`). If you fork or adapt this portfolio template, please replace personal branding copy, profile links, custom logo (`public/favicon.svg`), and personal project screenshots with your own.
+
+## 📬 Contact
+
+- **Email:** [himanvic.dev+1@gmail.com](mailto:himanvic.dev+1@gmail.com)
+- **X:** [@Himanvic_dev](https://x.com/Himanvic_dev)
+- **GitHub:** [github.com/himanvic](https://github.com/himanvic)

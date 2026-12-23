@@ -25,3 +25,5 @@ Disallow: /
 
 User-agent: PetalBot
 Disallow: /
+
+Sitemap: https://himanvic.pages.dev/sitemap.xml
