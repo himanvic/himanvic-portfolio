@@ -14,6 +14,8 @@ const REPO_IMAGES = Object.freeze({
   "pannavicweb": "/assets/images/projects/pannavic-web.webp",
   "pannavic-web": "/assets/images/projects/pannavic-web.webp",
   "cmantic-modern": "/assets/images/projects/cmantic-modern.webp",
+  "ext-diet": "/assets/images/projects/ext-diet.webp",
+  "extdiet": "/assets/images/projects/ext-diet.webp",
   "bottelneck.sys": "/assets/images/projects/bottelneck.webp",
   "bottelneck": "/assets/images/projects/bottelneck.webp",
   "sanskode": "/assets/images/projects/sanskode.webp",

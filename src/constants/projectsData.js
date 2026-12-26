@@ -69,4 +69,25 @@ export const PROJECTS = deepFreeze([
         "Built and maintained as a dedicated C/C++ developer productivity extension on GitHub.",
     },
   },
+  {
+    id: 4,
+    name: "ExtDiet",
+    image: "/assets/images/projects/ext-diet.webp",
+    tag: "VS Code Extension",
+    tech: ["Zero Runtime Deps", "Offline Profiler", "< 40 KB VSIX"],
+    accent: "#38bdf8",
+    description:
+      "Local-first VS Code extension bloat & usage profiler with disk footprint scanning, startup trigger auditing, Markdown/JSON reports, and dependency-safe cleanup. Zero telemetry and zero Webviews.",
+    link: "https://marketplace.visualstudio.com/items?itemName=himanvic.ext-diet",
+    repo: "https://github.com/himanvic/ext-diet",
+    breakdown: {
+      architecture: [
+        "100% native TreeView sidebar (~1–2 MB RAM, zero Webviews, zero runtime dependencies)",
+        "Deterministic A+–F Health Grade, disk bloat & startup trigger diagnostics",
+        "Dependency/pack-safe cleanup wizard plus local Markdown & JSON audit reports",
+      ],
+      workflow:
+        "Published on VS Code Marketplace & Open VSX with zero network requests and full offline execution.",
+    },
+  },
 ]);

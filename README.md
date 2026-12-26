@@ -40,6 +40,7 @@ I am a student developer focused on building strong fundamentals from the ground
 ## 🔬 Systems & Algorithmic Experiments
 
 * **[`cmantic-modern`](https://github.com/himanvic/cmantic-modern)** — Modernized C/C++ VS Code extension for code generation, refactoring helpers, and developer productivity.
+* **[`ExtDiet`](https://github.com/himanvic/ext-diet)** ([Marketplace](https://marketplace.visualstudio.com/items?itemName=himanvic.ext-diet)) — Local-first VS Code extension bloat & usage profiler (`< 40 KB`, zero runtime deps, zero Webviews, 100% offline).
 * **[`bottelneck.sys`](https://github.com/himanvic/bottelneck.sys)** — C++ systems and performance experimentation exploring memory layout, cache behavior, and low-level fundamentals.
 * **[`sanskode`](https://github.com/himanvic/sanskode)** — Python explorations, algorithmic problem solving, and automation scripts.
 

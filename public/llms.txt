@@ -18,6 +18,7 @@ Student developer learning C++ and Python fundamentals from first principles whi
 - [Vayunel](https://vayunel.pages.dev/) ([GitHub](https://github.com/himanvic/vayunel)): India-focused weather and CPCB-standardized AQI web app with PIN-code and city search.
 - [Pannavic](https://pannavicweb.pages.dev/) ([GitHub](https://github.com/himanvic/Pannavicweb)): Offline-first PDF, Office, and image studio powered by freestanding C++20 WebAssembly, QPDF AES-256 encryption, pixel redaction, and strict `connect-src 'none'` privacy.
 - [cmantic-modern](https://github.com/himanvic/cmantic-modern): Modernized C/C++ VS Code extension for code generation, refactoring helpers, and systems programming workflows.
+- [ExtDiet](https://marketplace.visualstudio.com/items?itemName=himanvic.ext-diet) ([GitHub](https://github.com/himanvic/ext-diet)): Local-first VS Code extension bloat & usage profiler with zero runtime dependencies, zero Webviews, and 100% offline execution.
 - [NaradNow](https://naradnow.pages.dev/) ([GitHub](https://github.com/himanvic/naradnow)): Indian news and current affairs dashboard with official PIB updates and topic filters.
 - [Rail & Route](https://rail-route-website.pages.dev) ([GitHub](https://github.com/himanvic/rail-route-website)): Privacy-first Indian Railways companion with live running status and zero PNR tracking.
 
